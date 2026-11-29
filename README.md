@@ -632,6 +632,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/monika-2204/DSA-Challenge/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1267-count-servers-that-communicate](https://github.com/monika-2204/DSA-Challenge/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/monika-2204/DSA-Challenge/tree/master/1631-path-with-minimum-effort) |
+| [1971-find-if-path-exists-in-graph](https://github.com/monika-2204/DSA-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -692,6 +693,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/monika-2204/DSA-Challenge/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1267-count-servers-that-communicate](https://github.com/monika-2204/DSA-Challenge/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/monika-2204/DSA-Challenge/tree/master/1631-path-with-minimum-effort) |
+| [1971-find-if-path-exists-in-graph](https://github.com/monika-2204/DSA-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -742,6 +744,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0785-is-graph-bipartite](https://github.com/monika-2204/DSA-Challenge/tree/master/0785-is-graph-bipartite) |
 | [1267-count-servers-that-communicate](https://github.com/monika-2204/DSA-Challenge/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/monika-2204/DSA-Challenge/tree/master/1631-path-with-minimum-effort) |
+| [1971-find-if-path-exists-in-graph](https://github.com/monika-2204/DSA-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -758,6 +761,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0547-number-of-provinces](https://github.com/monika-2204/DSA-Challenge/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/monika-2204/DSA-Challenge/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/monika-2204/DSA-Challenge/tree/master/0785-is-graph-bipartite) |
+| [1971-find-if-path-exists-in-graph](https://github.com/monika-2204/DSA-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
 |  |
 | ------- |
