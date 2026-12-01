@@ -62,6 +62,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0027-remove-element](https://github.com/monika-2204/DSA-Challenge/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/monika-2204/DSA-Challenge/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/monika-2204/DSA-Challenge/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/monika-2204/DSA-Challenge/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/monika-2204/DSA-Challenge/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/monika-2204/DSA-Challenge/tree/master/0046-permutations) |
@@ -153,6 +154,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0013-roman-to-integer](https://github.com/monika-2204/DSA-Challenge/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/monika-2204/DSA-Challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/monika-2204/DSA-Challenge/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/monika-2204/DSA-Challenge/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/monika-2204/DSA-Challenge/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/monika-2204/DSA-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/monika-2204/DSA-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -363,6 +365,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/monika-2204/DSA-Challenge/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/monika-2204/DSA-Challenge/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/monika-2204/DSA-Challenge/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/monika-2204/DSA-Challenge/tree/master/0074-search-a-2d-matrix) |
