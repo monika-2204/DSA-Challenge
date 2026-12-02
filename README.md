@@ -102,6 +102,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0896-monotonic-array](https://github.com/monika-2204/DSA-Challenge/tree/master/0896-monotonic-array) |
 | [0973-k-closest-points-to-origin](https://github.com/monika-2204/DSA-Challenge/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/monika-2204/DSA-Challenge/tree/master/0994-rotting-oranges) |
+| [0997-find-the-town-judge](https://github.com/monika-2204/DSA-Challenge/tree/master/0997-find-the-town-judge) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/monika-2204/DSA-Challenge/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/monika-2204/DSA-Challenge/tree/master/1046-last-stone-weight) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/monika-2204/DSA-Challenge/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -167,6 +168,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/monika-2204/DSA-Challenge/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/monika-2204/DSA-Challenge/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/monika-2204/DSA-Challenge/tree/master/0767-reorganize-string) |
+| [0997-find-the-town-judge](https://github.com/monika-2204/DSA-Challenge/tree/master/0997-find-the-town-judge) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/monika-2204/DSA-Challenge/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/monika-2204/DSA-Challenge/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/monika-2204/DSA-Challenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -765,6 +767,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0547-number-of-provinces](https://github.com/monika-2204/DSA-Challenge/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/monika-2204/DSA-Challenge/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/monika-2204/DSA-Challenge/tree/master/0785-is-graph-bipartite) |
+| [0997-find-the-town-judge](https://github.com/monika-2204/DSA-Challenge/tree/master/0997-find-the-town-judge) |
 | [1971-find-if-path-exists-in-graph](https://github.com/monika-2204/DSA-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
 |  |
