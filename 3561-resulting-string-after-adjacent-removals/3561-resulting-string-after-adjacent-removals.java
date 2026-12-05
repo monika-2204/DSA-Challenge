@@ -4,16 +4,19 @@ class Solution {
         return diff ==1 || diff==25;
     }
     public String resultingString(String s) {
-        StringBuilder str = new StringBuilder(s.length());
+        Stack<Character> st = new Stack<>();
         for(int i=0;i<s.length();i++){
-            char c = s.charAt(i);
-            int len = str.length();
-            if(len>0 && areconsecutive(str.charAt(len-1),c)){
-                str.deleteCharAt(len-1);
-            }else{
-                str.append(c);
+            if(!st.isEmpty() && areconsecutive(st.peek(),s.charAt(i))){
+                st.pop();
+            }
+            else{
+                st.push(s.charAt(i));
             }
         }
-        return str.toString();
+        StringBuilder str = new StringBuilder();
+        while(!st.isEmpty()){
+            str.append(st.pop());
+        }
+        return str.reverse().toString();
     }
 }
