@@ -159,6 +159,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0073-set-matrix-zeroes](https://github.com/monika-2204/DSA-Challenge/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/monika-2204/DSA-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/monika-2204/DSA-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/monika-2204/DSA-Challenge/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/monika-2204/DSA-Challenge/tree/master/0128-longest-consecutive-sequence) |
 | [0242-valid-anagram](https://github.com/monika-2204/DSA-Challenge/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/monika-2204/DSA-Challenge/tree/master/0347-top-k-frequent-elements) |
@@ -304,6 +305,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0032-longest-valid-parentheses](https://github.com/monika-2204/DSA-Challenge/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/monika-2204/DSA-Challenge/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/monika-2204/DSA-Challenge/tree/master/0079-word-search) |
+| [0127-word-ladder](https://github.com/monika-2204/DSA-Challenge/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/monika-2204/DSA-Challenge/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/monika-2204/DSA-Challenge/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/monika-2204/DSA-Challenge/tree/master/0301-remove-invalid-parentheses) |
@@ -691,6 +693,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/monika-2204/DSA-Challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/monika-2204/DSA-Challenge/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/monika-2204/DSA-Challenge/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/monika-2204/DSA-Challenge/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/monika-2204/DSA-Challenge/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/monika-2204/DSA-Challenge/tree/master/0207-course-schedule) |
@@ -808,4 +811,8 @@ A structured repository tracking my daily journey through Data Structures and Al
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/monika-2204/DSA-Challenge/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/monika-2204/DSA-Challenge/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
