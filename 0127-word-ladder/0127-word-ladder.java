@@ -27,22 +27,22 @@ class Solution {
             
             if(s.equals(endWord)) return v;
             
-            char[] arr = s.toCharArray();
+            StringBuilder arr = new StringBuilder(s);
 
-            for(int i=0;i<arr.length;i++){
-                char ch = arr[i];
+            for(int i=0;i<arr.length();i++){
+                char ch = arr.charAt(i);
                 for(char j='a';j<='z';j++){
                     if(ch==j){
                         continue;
                     }
-                    arr[i] = j;
-                    String newword = new String(arr);
+                    arr.setCharAt(i,j);
+                    String newword = arr.toString();
                     if(map.contains(newword)){
                         q.add(new pair(newword,v+1));
                         map.remove(newword);
                     }
                 }
-                arr[i] = ch;
+                arr.setCharAt(i,ch);
             }
         }
         return 0;
