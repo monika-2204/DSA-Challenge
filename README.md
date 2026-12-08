@@ -65,6 +65,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0036-valid-sudoku](https://github.com/monika-2204/DSA-Challenge/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/monika-2204/DSA-Challenge/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/monika-2204/DSA-Challenge/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/monika-2204/DSA-Challenge/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/monika-2204/DSA-Challenge/tree/master/0053-maximum-subarray) |
@@ -261,6 +262,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0026-remove-duplicates-from-sorted-array](https://github.com/monika-2204/DSA-Challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/monika-2204/DSA-Challenge/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/monika-2204/DSA-Challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/monika-2204/DSA-Challenge/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/monika-2204/DSA-Challenge/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/monika-2204/DSA-Challenge/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/monika-2204/DSA-Challenge/tree/master/0344-reverse-string) |
@@ -342,6 +344,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | ------- |
 | [0022-generate-parentheses](https://github.com/monika-2204/DSA-Challenge/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/monika-2204/DSA-Challenge/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/monika-2204/DSA-Challenge/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/monika-2204/DSA-Challenge/tree/master/0053-maximum-subarray) |
 | [0410-split-array-largest-sum](https://github.com/monika-2204/DSA-Challenge/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/monika-2204/DSA-Challenge/tree/master/0509-fibonacci-number) |
@@ -420,6 +423,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | ------- |
 | [0020-valid-parentheses](https://github.com/monika-2204/DSA-Challenge/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/monika-2204/DSA-Challenge/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/monika-2204/DSA-Challenge/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/monika-2204/DSA-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/monika-2204/DSA-Challenge/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/monika-2204/DSA-Challenge/tree/master/0144-binary-tree-preorder-traversal) |
@@ -817,4 +821,8 @@ A structured repository tracking my daily journey through Data Structures and Al
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/monika-2204/DSA-Challenge/tree/master/0127-word-ladder) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/monika-2204/DSA-Challenge/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
