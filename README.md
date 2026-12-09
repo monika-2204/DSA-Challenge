@@ -120,6 +120,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [1631-path-with-minimum-effort](https://github.com/monika-2204/DSA-Challenge/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/monika-2204/DSA-Challenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1672-richest-customer-wealth](https://github.com/monika-2204/DSA-Challenge/tree/master/1672-richest-customer-wealth) |
+| [1732-find-the-highest-altitude](https://github.com/monika-2204/DSA-Challenge/tree/master/1732-find-the-highest-altitude) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/monika-2204/DSA-Challenge/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2029-stone-game-ix](https://github.com/monika-2204/DSA-Challenge/tree/master/2029-stone-game-ix) |
@@ -375,6 +376,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0410-split-array-largest-sum](https://github.com/monika-2204/DSA-Challenge/tree/master/0410-split-array-largest-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1480-running-sum-of-1d-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/monika-2204/DSA-Challenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1732-find-the-highest-altitude](https://github.com/monika-2204/DSA-Challenge/tree/master/1732-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/monika-2204/DSA-Challenge/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/monika-2204/DSA-Challenge/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/3904-smallest-stable-index-ii) |
