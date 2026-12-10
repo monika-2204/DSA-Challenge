@@ -1,22 +1,21 @@
 class Solution {
     public List<Integer> findDisappearedNumbers(int[] nums) {
         int n = nums.length;
-        List<Integer> res = new ArrayList<>();
-
-        HashSet<Integer> freq = new HashSet<>();
 
         for(int i=0;i<n;i++){
-            freq.add(nums[i]);
-        }
-
-        int idx = 1;
-
-        while(idx<=n){
-            if(!freq.contains(idx)){
-                res.add(idx);
+            int id = Math.abs(nums[i]) -1;
+            if(nums[id]>0){
+                nums[id] = -nums[id];
             }
-            idx++;
         }
-        return res;
+
+        List<Integer> ans = new ArrayList<>();
+
+        for(int i=0;i<n;i++){
+            if(nums[i]>0){
+                ans.add(i+1);
+            }
+        }
+        return ans;
     }
 }
