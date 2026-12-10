@@ -3,18 +3,19 @@ class Solution {
         int n = nums.length;
         int m = operations.length;
         
-        HashMap<Integer,Integer> map = new HashMap<>();
-
+        int[] freq = new int[1000001];
+        
         for(int i=0;i<n;i++){
-            map.put(nums[i],i);
+            freq[nums[i]] = i;
         }
 
         for(int i=0;i<m;i++){
-                if(map.containsKey(operations[i][0])){
-                    nums[map.get(operations[i][0])] = operations[i][1];
-                    Integer val = map.remove(operations[i][0]);
-                    map.put(operations[i][1],val);
-                }
+            int oldval = operations[i][0];
+            int newval = operations[i][1];
+
+            int idx = freq[oldval];
+            nums[idx] = newval;
+            freq[newval] = idx;
         }
         return nums;
     }
