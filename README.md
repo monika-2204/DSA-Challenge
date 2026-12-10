@@ -129,6 +129,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/monika-2204/DSA-Challenge/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/monika-2204/DSA-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2256-minimum-average-difference](https://github.com/monika-2204/DSA-Challenge/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/monika-2204/DSA-Challenge/tree/master/2301-match-substring-after-replacement) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/monika-2204/DSA-Challenge/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -178,6 +179,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/monika-2204/DSA-Challenge/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/monika-2204/DSA-Challenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/monika-2204/DSA-Challenge/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2295-replace-elements-in-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/monika-2204/DSA-Challenge/tree/master/2301-match-substring-after-replacement) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/monika-2204/DSA-Challenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/monika-2204/DSA-Challenge/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -568,6 +570,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0735-asteroid-collision](https://github.com/monika-2204/DSA-Challenge/tree/master/0735-asteroid-collision) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/monika-2204/DSA-Challenge/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/monika-2204/DSA-Challenge/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/monika-2204/DSA-Challenge/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/monika-2204/DSA-Challenge/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/monika-2204/DSA-Challenge/tree/master/3498-reverse-degree-of-a-string) |
