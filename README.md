@@ -20,6 +20,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0009-palindrome-number](https://github.com/monika-2204/DSA-Challenge/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/monika-2204/DSA-Challenge/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/monika-2204/DSA-Challenge/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/monika-2204/DSA-Challenge/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/monika-2204/DSA-Challenge/tree/master/0050-powx-n) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/monika-2204/DSA-Challenge/tree/master/0509-fibonacci-number) |
@@ -532,6 +533,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/monika-2204/DSA-Challenge/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/monika-2204/DSA-Challenge/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0090-subsets-ii) |
 | [0389-find-the-difference](https://github.com/monika-2204/DSA-Challenge/tree/master/0389-find-the-difference) |
