@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/minimum-steps-to-target-cell">4473. Minimum Steps to Target Cell</a></h2><h3>Medium</h3><hr><p>You are given a 2D integer array <code>grid</code> of size <code>m &times; n</code> and an integer array <code>target</code> of length 2, where <code>target = [tr, tc]</code> represents the target cell.</p>
+<h2><a href="https://leetcode.com/problems/minimum-steps-to-target-cell">4135. Minimum Steps to Target Cell</a></h2><h3>Medium</h3><hr><p>You are given a 2D integer array <code>grid</code> of size <code>m &times; n</code> and an integer array <code>target</code> of length 2, where <code>target = [tr, tc]</code> represents the target cell.</p>
 
 <p>Each cell <code>(r, c)</code> has four directions: <strong>Up</strong>, <strong>Down</strong>, <strong>Left</strong>, and <strong>Right</strong>. An <strong>open direction</strong> indicates a side of the cell through which movement is allowed, while a closed direction prevents movement. These directions are defined by a 4-bit integer mask <code>grid[r][c]</code>, where a <span data-keyword="set-bit">set bit</span> indicates that the direction is open:</p>
 
