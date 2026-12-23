@@ -51,6 +51,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [3871-count-commas-in-range-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/monika-2204/DSA-Challenge/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/3876-construct-uniform-parity-array-ii) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/monika-2204/DSA-Challenge/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Array
 |  |
 | ------- |
@@ -155,6 +156,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [3876-construct-uniform-parity-array-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/monika-2204/DSA-Challenge/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/3904-smallest-stable-index-ii) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/monika-2204/DSA-Challenge/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Hash Table
 |  |
 | ------- |
@@ -493,6 +495,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [3411-maximum-subarray-with-equal-products](https://github.com/monika-2204/DSA-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/monika-2204/DSA-Challenge/tree/master/3483-unique-3-digit-even-numbers) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/monika-2204/DSA-Challenge/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/monika-2204/DSA-Challenge/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -835,6 +838,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/monika-2204/DSA-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/monika-2204/DSA-Challenge/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Topological Sort
 |  |
 | ------- |
