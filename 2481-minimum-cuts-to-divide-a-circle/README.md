@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/minimum-cuts-to-divide-a-circle">2575. Minimum Cuts to Divide a Circle</a></h2><h3>Easy</h3><hr><p>A <strong>valid cut</strong> in a circle can be:</p>
+<h2><a href="https://leetcode.com/problems/minimum-cuts-to-divide-a-circle">2481. Minimum Cuts to Divide a Circle</a></h2><h3>Easy</h3><hr><p>A <strong>valid cut</strong> in a circle can be:</p>
 
 <ul>
 	<li>A cut that is represented by a straight line that touches two points on the edge of the circle and passes through its center, or</li>
