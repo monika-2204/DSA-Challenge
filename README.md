@@ -36,6 +36,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [1927-sum-game](https://github.com/monika-2204/DSA-Challenge/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/monika-2204/DSA-Challenge/tree/master/2029-stone-game-ix) |
 | [2409-count-days-spent-together](https://github.com/monika-2204/DSA-Challenge/tree/master/2409-count-days-spent-together) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/monika-2204/DSA-Challenge/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/monika-2204/DSA-Challenge/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/monika-2204/DSA-Challenge/tree/master/2652-sum-multiples) |
@@ -522,6 +523,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0836-rectangle-overlap](https://github.com/monika-2204/DSA-Challenge/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/monika-2204/DSA-Challenge/tree/master/0973-k-closest-points-to-origin) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/monika-2204/DSA-Challenge/tree/master/1232-check-if-it-is-a-straight-line) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/monika-2204/DSA-Challenge/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## K-D Tree
 |  |
 | ------- |
