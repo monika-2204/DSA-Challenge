@@ -84,6 +84,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/monika-2204/DSA-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0128-longest-consecutive-sequence](https://github.com/monika-2204/DSA-Challenge/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/monika-2204/DSA-Challenge/tree/master/0130-surrounded-regions) |
+| [0136-single-number](https://github.com/monika-2204/DSA-Challenge/tree/master/0136-single-number) |
 | [0200-number-of-islands](https://github.com/monika-2204/DSA-Challenge/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0240-search-a-2d-matrix-ii) |
@@ -564,6 +565,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0029-divide-two-integers](https://github.com/monika-2204/DSA-Challenge/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/monika-2204/DSA-Challenge/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/monika-2204/DSA-Challenge/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/monika-2204/DSA-Challenge/tree/master/0191-number-of-1-bits) |
 | [0389-find-the-difference](https://github.com/monika-2204/DSA-Challenge/tree/master/0389-find-the-difference) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/monika-2204/DSA-Challenge/tree/master/3644-maximum-k-to-sort-a-permutation) |
