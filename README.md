@@ -36,6 +36,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/monika-2204/DSA-Challenge/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1927-sum-game](https://github.com/monika-2204/DSA-Challenge/tree/master/1927-sum-game) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/monika-2204/DSA-Challenge/tree/master/2029-stone-game-ix) |
 | [2409-count-days-spent-together](https://github.com/monika-2204/DSA-Challenge/tree/master/2409-count-days-spent-together) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/monika-2204/DSA-Challenge/tree/master/2481-minimum-cuts-to-divide-a-circle) |
@@ -134,6 +135,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [1822-sign-of-the-product-of-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/monika-2204/DSA-Challenge/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/monika-2204/DSA-Challenge/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/monika-2204/DSA-Challenge/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -827,10 +829,12 @@ A structured repository tracking my daily journey through Data Structures and Al
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/monika-2204/DSA-Challenge/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/monika-2204/DSA-Challenge/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Graph Theory
 |  |
 | ------- |
@@ -863,6 +867,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/monika-2204/DSA-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/monika-2204/DSA-Challenge/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Topological Sort
