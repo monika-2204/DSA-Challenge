@@ -23,6 +23,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [0029-divide-two-integers](https://github.com/monika-2204/DSA-Challenge/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/monika-2204/DSA-Challenge/tree/master/0050-powx-n) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/monika-2204/DSA-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0507-perfect-number](https://github.com/monika-2204/DSA-Challenge/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/monika-2204/DSA-Challenge/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/monika-2204/DSA-Challenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/monika-2204/DSA-Challenge/tree/master/0668-kth-smallest-number-in-multiplication-table) |
