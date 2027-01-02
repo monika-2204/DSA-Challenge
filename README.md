@@ -39,6 +39,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 | [1979-find-greatest-common-divisor-of-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/monika-2204/DSA-Challenge/tree/master/2029-stone-game-ix) |
 | [2409-count-days-spent-together](https://github.com/monika-2204/DSA-Challenge/tree/master/2409-count-days-spent-together) |
+| [2413-smallest-even-multiple](https://github.com/monika-2204/DSA-Challenge/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/monika-2204/DSA-Challenge/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/monika-2204/DSA-Challenge/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/monika-2204/DSA-Challenge/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -868,6 +869,7 @@ A structured repository tracking my daily journey through Data Structures and Al
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/monika-2204/DSA-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2413-smallest-even-multiple](https://github.com/monika-2204/DSA-Challenge/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/monika-2204/DSA-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/monika-2204/DSA-Challenge/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Topological Sort
